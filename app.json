@@ -18,6 +18,10 @@
       },
       "package": "com.anonymous.tringlisapp"
     },
+    
+    "experiments": {
+  "baseUrl": "/tringlis-app"
+},
     "web": {
       "favicon": "./assets/favicon.png"
     },
